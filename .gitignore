@@ -28,3 +28,6 @@ Thumbs.db
 npm-debug.log*
 .pnp
 .pnp.*
+
+# local Claude context
+CLAUDE.local.md
