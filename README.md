@@ -79,3 +79,7 @@ Screenshots use fictional student names and sample financial data.
     <td><img src="docs/screenshots/07-navbar-dropdown.png" alt="Navbar menu"><br><sub>The glass navbar morphing into a menu panel</sub></td>
   </tr>
 </table>
+
+## License
+
+MIT. See [LICENSE](LICENSE).
